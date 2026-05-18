@@ -109,4 +109,4 @@ The final distribution assets will be cleanly built out into the local `dist/` d
 
 ## 📝 License
 
-This project is open-source and available under the [MIT License](https://opensource.org/license/mit).
+This project is open-source and available under the [MIT License](LICENSE).
