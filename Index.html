@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quasnam Editor</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a94d8248a6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="toolbar">
+            <h1>Quasnam Editor</h1>
+            <div class="toolbar-actions">
+                <button id="code-file">Open File...</button>
+                <button id="save-file">Save File...</button>
+                <button id="open-terminal">Open Terminal</button>
+            </div>
+        </header>
+        
+        <div class="tabs-bar">
+            <div class="tabs-list">
+                <button class="tab active" data-tab-id="1">Untitled-1</button>
+            </div>
+            <button id="newtab"><i class="fa-solid fa-plus"></i> Create New File</button>
+        </div>
+
+        <div class="main-content">
+            <textarea id="code-input" placeholder="Write your code here..." spellcheck="false"></textarea>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

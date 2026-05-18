@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body, html {
+    height: 100%;
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #1e1e1e;
+    color: #f4f4f4;
+    overflow: hidden;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+.toolbar {
+    background-color: #2d2d2d;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #3c3c3c;
+}
+
+.toolbar h1 {
+    font-size: 1.2rem;
+    color: #00adb5;
+}
+
+.toolbar-actions button {
+    margin-left: 10px;
+}
+
+#open-terminal, #code-file, #save-file {
+    background-color: #00adb5;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+
+#open-terminal:hover, #code-file:hover, #save-file:hover {
+    background-color: #007c82;
+}
+
+.tabs-bar {
+    background-color: #2d2d2d;
+    display: flex;
+    align-items: center;
+    padding: 5px 20px 0 20px;
+    border-bottom: 2px solid #3c3c3c;
+}
+
+.tabs-list {
+    display: flex;
+}
+
+.tab {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #3c3c3c;
+    color: #f4f4f4;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px 4px 0 0;
+    margin-right: 5px;
+    transition: background 0.2s;
+}
+
+.tab.active {
+    background-color: #00adb5;
+    color: white;
+}
+
+.tab:hover:not(.active) {
+    background-color: #007c82;
+}
+
+.tab-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
+    color: #a0a0a0;
+    font-size: 14px;
+    font-weight: bold;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+.tab-close:hover {
+    background-color: #ef4444;
+    color: white;
+}
+
+#newtab {
+    background-color: transparent;
+    color: #00adb5;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: color 0.2s;
+}
+
+#newtab:hover {
+    color: #007c82;
+}
+
+.main-content {
+    display: flex;
+    flex: 1;
+    height: calc(100vh - 90px);
+}
+
+#code-input {
+    width: 100%;
+    height: 100%;
+    background-color: #1e1e1e;
+    color: #d4d4d4;
+    border: none;
+    padding: 15px;
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+    line-height: 1.5;
+}
