@@ -1,6 +1,5 @@
 # { QUASNAM EDITOR }
 
-![Quasnam Editor Logo](icon.png)
 [![Download Quasnam Editor](https://a.fsdn.com/con/app/sf-download-button)](https://sourceforge.net/projects/quasnam-editor/files/latest/download)
 
 Quasnam Editor is a sleek, minimalist, high-performance desktop code editor built for developers who want a fast, distraction-free environment. Think of it as **Sublime Text on steroids**—offering a lightweight text-editing core combined with deep, one-click integration into your native operating system's terminal environment.
